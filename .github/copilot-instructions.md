@@ -11,6 +11,17 @@ This repository is a Dutch vocabulary flashcard PWA. The application is in `inde
 - Do not merge your own PR, change deployment settings, introduce external paid services, or add secrets. Do not approve a release solely on the basis of AI recommendations.
 - Never copy private notes, personal context, credentials or tokens into this public repository.
 
+## Multi-model pilot (manual dispatch until verified)
+ 
+- Claude provides a second, independent code review; assess the diff, potential regressions and coverage, without writing to the implementation branch.
+- Gemini provides documentation and research verification when the task needs it; return primary-source links and distinguish confirmed facts from assumptions.
+- Grok evaluates current trends or alternative approaches when useful; verify claims independently and do not treat social posts as definitive evidence.
+- Route only tasks that need a given model. Do not send all prompts to every model.
+- Return each model's result to the issue or review with model name, scope, evidence, status, limitations and a proposed next action. ChatGPT resolves conflicting findings against the actual code and tests.
+- A task is complete only after implementation, independent review and acceptance criteria are verified. No auto-merge or deployment.
+- No separate paid API, extra credits, metered overage or new subscriptions without explicit approval; verify available included credits and spending limits before agent execution. Start with one pilot. No tokens or credentials in repository files or issues.
+- This is a workflow specification, not proof that external accounts are connected or that automated cross-provider dispatch is operational.
+ 
 ## Quality gates
 
 - Preserve mobile UI, existing flashcard progress, local storage and offline functionality.
